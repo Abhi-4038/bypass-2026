@@ -1,0 +1,3 @@
+# Tool commands used in this challenge
+
+dictionary and its complete canonical answer are not visible, and several long answer strings (such as the full note-5 phase

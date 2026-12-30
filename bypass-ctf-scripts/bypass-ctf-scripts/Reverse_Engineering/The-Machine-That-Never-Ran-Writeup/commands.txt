@@ -1,0 +1,9 @@
+# Tool commands used in this challenge
+
+$ strings -n 5 the-machine | head -20        # relevant lines only
+$ objdump -d -M intel --no-show-raw-insn the-machine > disasm.txt
+Five strings of six characters match a 5×6 tray, and two of them contain a dot, just like the tray.
+The order printed by strings is only the order in which the text is stored. It is not the row
+I got this wrong at first. My first simulator used the strings order, and also had the teeth of
+$ gdb -q -batch -ex 'break *0x100343c' -ex 'run < junk.txt' \
+Do not trust the order of strings . Follow the pointers that the program itself uses.

@@ -1,0 +1,8 @@
+# Tool commands used in this challenge
+
+where image challenges conceal information: metadata, readable strings and data appended to the file.
+No useful EXIF author, capture date or GPS information was identified. A search for readable strings did not reveal a
+The emphasized word from the poem was tested as a passphrase with steghide, a utility that supports embedding
+steghide extract -sf unknown_img.jpeg -p SURVIVE
+steghide
+Checked metadata, strings and basic file structure.

@@ -1,0 +1,5 @@
+# Tool commands used in this challenge
+
+bytes, equivalent to 4,599 sectors of 512 bytes. The initial strings output exposed a compact format specification
+command returned generic data, while strings revealed the embedded record definitions. A sector-level parser was
+strings -n 6 Palimpsest_Index1.img | head

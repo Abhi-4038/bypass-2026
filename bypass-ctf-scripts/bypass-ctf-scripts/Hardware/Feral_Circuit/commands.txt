@@ -1,0 +1,6 @@
+# Tool commands used in this challenge
+
+that all prior answer strings were correct.
+used; they are not a replacement for the complete per-record answer strings required by the chain.
+strings or claim that every solver listing is reproduced verbatim.
+join the two returned strings with LF and immediately attempt the next record. Save a record-number-to-answer log so that any

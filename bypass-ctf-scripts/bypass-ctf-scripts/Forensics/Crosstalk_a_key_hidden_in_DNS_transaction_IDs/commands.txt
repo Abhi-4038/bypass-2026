@@ -1,0 +1,4 @@
+# Tool commands used in this challenge
+
+$ tshark -r capture.pcap -T fields -e frame.number -e ip.id -e udp.srcport -e dns.id
+$ tshark -r capture.pcap -T fields -e dns.id | cut -c5-6 | tr -d '\n'

@@ -1,0 +1,4 @@
+# Tool commands used in this challenge
+
+The key lesson is to treat every layer as a format with explicit boundaries and validation. Printable strings are
+strings -n 6 FEDRA_Blackout_Logs.img | sort | uniq -c | sort -rn

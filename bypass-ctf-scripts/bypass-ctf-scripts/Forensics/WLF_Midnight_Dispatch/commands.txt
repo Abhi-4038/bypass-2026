@@ -1,0 +1,5 @@
+# Tool commands used in this challenge
+
+which tshark
+strings -n 6 WLF_Midnight_Dispatch.pcap | head -80
+The strings output contained a particularly useful clue describing a calibration mask, stream interleaving, and zlib

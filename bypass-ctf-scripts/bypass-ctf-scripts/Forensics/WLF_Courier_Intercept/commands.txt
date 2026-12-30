@@ -1,0 +1,4 @@
+# Tool commands used in this challenge
+
+Puzzle. 12 strings of length 23, each with 9 copies. Every copy has one wrong letter plus
+Answer. 12 strings joined, starting PYJFM6Y95TQTD2BX4S98J5H .

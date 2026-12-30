@@ -1,0 +1,7 @@
+# Tool commands used in this challenge
+
+Check 2: Hidden strings inside the binary
+Check 5: strings command
+Running strings send_money_get_flag.jpeg | grep -i "bypass\|ctf\|flag\|http"
+strings grep
+Ran strings piped through grep

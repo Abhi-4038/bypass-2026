@@ -1,0 +1,10 @@
+# Tool commands used in this challenge
+
+file image.png\nexiftool image.png\nstrings -n 8 image.png | head -20
+file image.png\nexiftool image.png\nstrings -n 8 image.png | head -20
+JOHN & MARY
+“JOHN & MARY”. This matched the challenge's description of a different name hanging where the earlier sign
+The transcript also recorded that Google Maps listed John & Mary at Oleandrów 5, providing an additional
+The latest imagery showed JOHN & MARY.
+The replacement business name was identified as “John & Mary”. The accepted flag preserved the title-case
+coordinates\n ↓\nOleandrów storefronts\n ↓\nHistorical Street View comparison\n ↓\nJOHN & MARY

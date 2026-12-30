@@ -1,0 +1,5 @@
+# Tool commands used in this challenge
+
+A fictional inscription alphabet uses distinct variable-length strings of two through four letters
+truncated in the pasted log. The exact final answer strings for every intermediate puzzle, the full stage-54 route answer,
+should decompress and parse as PLR4 only when the preceding answer strings and their newline ordering are exact.

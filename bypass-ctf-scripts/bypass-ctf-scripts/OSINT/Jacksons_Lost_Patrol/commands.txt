@@ -1,0 +1,4 @@
+# Tool commands used in this challenge
+
+• A table of squared distances between the plates, headed “SURVEY R2 - 1 BAD”.
+bad = [(i, j) for i, j, r2 in table

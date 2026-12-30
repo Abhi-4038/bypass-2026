@@ -1,0 +1,3 @@
+# Tool commands used in this challenge
+
+The first pass examined file type, metadata, byte structure, printable strings and pixel dimensions. The visible image

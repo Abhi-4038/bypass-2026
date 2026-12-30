@@ -1,0 +1,4 @@
+# Tool commands used in this challenge
+
+Flag: BYPASS_CTF{qu137_57r1n95_571ll_51n9} (“quiet strings still sing”)
+This leetspeak translates to “quiet strings still sing” — a fitting epitaph for a challenge built

@@ -1,0 +1,4 @@
+# Tool commands used in this challenge
+
+rules. The resulting byte strings are concatenated and rendered as lowercase hexadecimal. The transcript reports the
+Maintain a mapping from gloss symbols to candidate strings and reject any assignment that conflicts with an existing
